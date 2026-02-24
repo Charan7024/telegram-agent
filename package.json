@@ -1,0 +1,16 @@
+{
+  "name": "telegram-agent",
+  "version": "1.0.0",
+  "description": ".NET & DevOps Daily Digest Bot for Telegram",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test-agent": "node agent.js"
+  },
+  "dependencies": {
+    "next": "14.1.0",
+    "react": "^18",
+    "react-dom": "^18"
+  }
+}
